@@ -1,0 +1,45 @@
+MIDNIGHT 64  /  ULTIMATE EDITION                  BREADBIN RUNNER
+Happy New Year 2027!                        PAL / 1 MHz / 5 minutes
+
+This demo contains flashing colours and fireworks.
+
+BEFORE YOU START
+Copy the MID64 folder to a USB drive. Keep all files together.
+Insert the drive and turn on the C64 Ultimate. Hold the Commodore
+key (C=) and tap RESTORE. Choose Disk File Browser and open the USB
+drive. Use W/S to move, D to enter a folder and A to go back.
+
+Back up your settings in a writable folder.
+F1 > Configuration > Save to File. Use a fresh name such as MY64.
+If you have REU data you want to keep, save that separately first.
+F1 > C64 Machine > Save REU Memory. Use a name such as MYREU.
+Loading MID64.REU overwrites the entire 16 MiB of expansion memory.
+A CFG backup only saves settings.
+
+START IN STEREO
+Open the MID64 folder. Highlight each file, press RETURN, choose
+the command and press RETURN again. Wait for each step to finish.
+
+  1. MID64.CFG   > Load Settings
+  2. MID64.REU   > Load into REU
+  3. MID64.PRG   > Run
+
+START IN MONO
+  1. MONO.CFG    > Load Settings
+  2. MID64.REU   > Load into REU
+  3. MONO.PRG    > Run
+
+The CFG applies the settings. You still need to load the REU image.
+Both profiles set PAL, Turbo Off and a 16 MB REU. They use internal
+UltiSIDs and unmap the physical SID sockets. Stereo uses $D400 and
+$D420. Mono uses $D400. Master volume is unchanged.
+
+AFTER THE SHOW
+Press SPACE on the black end screen to replay. To exit the demo,
+choose Reset C64 in the Ultimate menu. Load your saved MY64.CFG
+with Load Settings to restore your setup. If needed, load your saved
+REU image with Load into REU afterwards.
+
+Both versions have been tested in PAL VICE. Physical C64 Ultimate
+testing is still open. For troubleshooting and source code, visit
+https://github.com/breadbin-runner/midnight-64

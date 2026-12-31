@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+/src/*.png
+/src/frames/
+/src/music.bin
+/src/release/*.PRG
+/src/release/*.REU
